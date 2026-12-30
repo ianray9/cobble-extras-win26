@@ -1,0 +1,13 @@
+name = "Os' Mint Hints for Cobblemon"
+filename = "Os' Mint Hints (Cobblemon).zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RQWNpUSb/versions/AgFIFkM8/Os%27%20Mint%20Hints%20%28Cobblemon%29.zip"
+hash-format = "sha512"
+hash = "db1cbf75b7682c7ebf62233807ac46f0a14a54b014cf8e3821fa3520b3947bfdfe987d168b7034fa8706230aeda633f494bf6304e8b3710ad8d8bc9e0304c313"
+
+[update]
+[update.modrinth]
+mod-id = "RQWNpUSb"
+version = "AgFIFkM8"

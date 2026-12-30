@@ -1,0 +1,13 @@
+name = "Craft & Find"
+filename = "craftandfind-1.5.3-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AcxQ8c0S/versions/2lV1e6ei/craftandfind-1.5.3-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "b75be728dabc0084259480e6878b35696518062306837375502966775b9dc5893bf7da204b70903af46613f05342a021b513fcd06f90a1aea095baf54c18ad6e"
+
+[update]
+[update.modrinth]
+mod-id = "AcxQ8c0S"
+version = "2lV1e6ei"

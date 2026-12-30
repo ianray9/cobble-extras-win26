@@ -1,0 +1,13 @@
+name = "Airstrike Mod"
+filename = "airstrike-2.0.0+mc1.21-1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9dEhYBFU/versions/V0PJvhXG/airstrike-2.0.0%2Bmc1.21-1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "83c545ea9cc0b01ce86b4f50de045ec594579f2b33f8cb416164fb949b888aa1b3473a069f8fed38b181f8aaae13653f16793c917127b0316c8c6e6067725706"
+
+[update]
+[update.modrinth]
+mod-id = "9dEhYBFU"
+version = "V0PJvhXG"

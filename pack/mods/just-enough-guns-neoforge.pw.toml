@@ -1,0 +1,13 @@
+name = "Overgunned (formerly Just Enough Guns New)"
+filename = "jegn-1.8.5+fabric1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dxTydNDF/versions/dvz6gWMM/jegn-1.8.5%2Bfabric1.21.1.jar"
+hash-format = "sha512"
+hash = "858527d5cf8990f9785a3ad0d527edc0c14d7ea4e7e35ee29e50688efd4ea22116d9bac324b0e38f551c9a58b1e8677af92f27a99021c6c7b4aa8608be3135ab"
+
+[update]
+[update.modrinth]
+mod-id = "dxTydNDF"
+version = "dvz6gWMM"

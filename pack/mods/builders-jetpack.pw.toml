@@ -1,0 +1,13 @@
+name = "Builders Jetpack"
+filename = "BuildersJetpack-1.5.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L524D8Os/versions/eiRKKSdJ/BuildersJetpack-1.5.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "754697700bbcf1994b29c5d20ad5f53199020b5640e1e14f44055babe513f17b82dd6c84b7ed2dc1ed6592bdbcfc7afe15a4f908900c346736f47c5033236500"
+
+[update]
+[update.modrinth]
+mod-id = "L524D8Os"
+version = "eiRKKSdJ"

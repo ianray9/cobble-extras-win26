@@ -1,0 +1,13 @@
+name = "Cobblemon: Trainers Backpack"
+filename = "cobblemon_trainers_backpack-fabric-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7m9uI5ma/versions/P5dS2bL1/cobblemon_trainers_backpack-fabric-1.0.2.jar"
+hash-format = "sha512"
+hash = "8f9e420e720d2bf60dbb976b9a675b8628a137ef6abba0fbda2f2f5bc865476741a98d3c014c5cd4358c8e2f5fab7bc4b570cde4aaf9e4888b470cda5125b164"
+
+[update]
+[update.modrinth]
+mod-id = "7m9uI5ma"
+version = "P5dS2bL1"

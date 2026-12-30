@@ -4,3 +4,5 @@
 
 ## Updating
 Delete files in you instance's mod folder starting with `extra-`, and then add the new mods
+
+**NOTE:** mods in the resource packs folder are client side only, so they are optional. 

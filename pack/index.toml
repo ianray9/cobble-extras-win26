@@ -1,2 +1,161 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "9481b3890bcf02d0aa1d8ffa77208d16ba646ff93abf7d9e23ab3ce8322729f4"
+metafile = true
+
+[[files]]
+file = "mods/airstrike-mod.pw.toml"
+hash = "f7a6e37df4cd4926a526419b3f42f1b9d40e168d4b2703a21ac1e232b6458f53"
+metafile = true
+
+[[files]]
+file = "mods/builders-jetpack.pw.toml"
+hash = "52d00bf56d4936dbc8f81429734a513571147a3114eb19de2cbeb1ffe389b015"
+metafile = true
+
+[[files]]
+file = "mods/casino-rocket.pw.toml"
+hash = "24a70bb68313d67594a842d664d9e2672e9495b3a7613410c8f9fd65a68dc114"
+metafile = true
+
+[[files]]
+file = "mods/cobbleloots.pw.toml"
+hash = "8064323f175906c9f0a49f5b3cbe8af014e451b0111be0e6ea162b718d904d62"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-ball-stickers.pw.toml"
+hash = "49977931fef02a726eaf84a19ea3b55cda10d068ea1422070d7295f711d4e94d"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-battle-tower.pw.toml"
+hash = "d848610b5514eccb9583edf678e6f6873b17580e5f52a7ccd18c72e0bcc59eeb"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-trainers-backpack.pw.toml"
+hash = "ce747e05ee5e0620f8843c719abf533403236ac0eec2c6126f6e7e0abd095120"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-utility-plus.pw.toml"
+hash = "aa9396e638ac9c7c8441a70e809ce1f0a3779cc5ba7c4380503a76e4fb6d28a3"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "6b399f034ad4b237dd166fe0325d1947476ef4e878a4ac2c0d77cde5bb1f7484"
+metafile = true
+
+[[files]]
+file = "mods/common-storage-lib.pw.toml"
+hash = "5676be3e60080eb2393e6dc86e509c2676ac41943eeca0d7854f8fb243160f96"
+metafile = true
+
+[[files]]
+file = "mods/configuration.pw.toml"
+hash = "4c3179c71934c8e8b020b6b5cef74f05fcf0e18ca48f016d5ecc979cd28e41ea"
+metafile = true
+
+[[files]]
+file = "mods/craft-find.pw.toml"
+hash = "72fd6011cbbfa3eb3cbd6769791a891a7eed25a873103643725634834a080779"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-lights.pw.toml"
+hash = "594d239e80ce0c7a4ebbdd78e43424b767347d186f61b094bf75a27556d852d3"
+metafile = true
+
+[[files]]
+file = "mods/fantasy_armor.pw.toml"
+hash = "dbdb96c27766a88fc6572744eb4dc36b98ecdf1f9f4dc339336c6b7d6b3688ff"
+metafile = true
+
+[[files]]
+file = "mods/fantasy_weapons.pw.toml"
+hash = "cfb47461420ff49e220c9bfabc848578d539f5134e01bd3a20b29bff7006f111"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "f2dd3bcc1e38d91445004d43d84ed98f1e6c4c7284f0b91a80ca01129740044a"
+metafile = true
+
+[[files]]
+file = "mods/gliders.pw.toml"
+hash = "00c297ac149ba938cd102ce2ec50939b9bf8c64c68fe6f3b7bc9f1f168d489de"
+metafile = true
+
+[[files]]
+file = "mods/immersive-melodies.pw.toml"
+hash = "bc48378fa5919ed4a38bc549cf006514857d865ebc1239ed2a7fa205ebcdcede"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-guns-neoforge.pw.toml"
+hash = "4a094ec30449d2c83b4b9d7d94fd0fd61b01463d244b555ce84cde1380749192"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "bf9bc897d01cf9943f1e2fc97c9e73fc2536d88668f8349154160486da219efb"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "22ca1b774bd7f8e29a672455d8aedc1c4929c79c365cb18116173643cf22e183"
+metafile = true
+
+[[files]]
+file = "mods/only-hammers-and-excavators.pw.toml"
+hash = "6fce72ceaa33af20577bbfff9c998c160886686796f63fb3221f373f37aa6431"
+metafile = true
+
+[[files]]
+file = "mods/pokebelt-cobblemon.pw.toml"
+hash = "e8f436efef0c12b1b0db920e483728304e5f2fd205bc18b1482443442a278bbc"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "2272f386d6106a691953f80822614643f0a4ef9df1cbff71fcc02caebd8ad45b"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "e21c031845dcc1a21186d278be5f51f9b901b23da9661a227d8f38b27a92f340"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "e2319f2f3adf72a80c5af8f7eea1986424478d31e0970707f17701d397faaa1f"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "403f4eb9321fc24869871a3c20db433f8e009e26ef91afb59c618bb720f932ee"
+metafile = true
+
+[[files]]
+file = "mods/village-spawn-point.pw.toml"
+hash = "a7b27a21fe2ef0449be4b1f027479724b35a4464040d40a4b8b3b83fd2169702"
+metafile = true
+
+[[files]]
+file = "mods/wild-battle-api.pw.toml"
+hash = "33c55b3295464916bfea16af156b2a87f4441186446d90fbba1d373f64a74140"
+metafile = true
+
+[[files]]
+file = "resourcepacks/os-mint-hints-for-cobblemon.pw.toml"
+hash = "b05cc80b0d047eb2baf93538d03843b448973b716df860606f4e3bb5256d7ceb"
+metafile = true
+
+[[files]]
+file = "world/datapacks/cobbletowns-continued.pw.toml"
+hash = "fef0ff597819569fda13a9ac0c387fd789d59821bb04060158fccfe53a96601e"
+metafile = true

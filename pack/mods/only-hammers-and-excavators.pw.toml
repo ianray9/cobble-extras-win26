@@ -1,0 +1,13 @@
+name = "Only Hammers And Excavators"
+filename = "1.21.1-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OwtcCsNI/versions/ayhv9V9W/1.21.1-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "af4f0fccb1cb44875c8e8c232ca72ef47765ade8a07cf109b422e4dd1e3b874ff8775dfa1c7ca97e1342d18489a95a52f4f491a489e94f71f135318d0a1c3f89"
+
+[update]
+[update.modrinth]
+mod-id = "OwtcCsNI"
+version = "ayhv9V9W"
